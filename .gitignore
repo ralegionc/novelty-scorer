@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Derived embedding caches
+*.embcache.npz
+
+# Derived embedding caches (regenerated on demand from the corpus)
+*.embcache.npz
+
+# Fetched corpora (rebuild with scripts/build_corpus.py)
+data/corpus_*.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/

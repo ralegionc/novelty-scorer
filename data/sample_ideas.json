@@ -1,0 +1,14 @@
+[
+  {"id": "i01", "text": "Use temperature scaling to calibrate the confidence of a deep neural network classifier."},
+  {"id": "i02", "text": "Pre-train a bidirectional transformer with a masked language modeling objective for language understanding."},
+  {"id": "i03", "text": "Apply conformal prediction to calibrate and abstain on the tool-use decisions of an LLM agent, giving distribution-free guarantees on when the agent should call an external API."},
+  {"id": "i04", "text": "Use citation-graph message passing to learn scientific document embeddings, then run conformal out-of-distribution detection to flag papers whose claims fall outside the training literature."},
+  {"id": "i05", "text": "Quantify semantic uncertainty in language generation by clustering sampled outputs into meaning classes and measuring entropy over the clusters."},
+  {"id": "i06", "text": "Meta-learn a diffusion model initialization so that a text-to-image generator adapts to a new artistic style from only a handful of examples."},
+  {"id": "i07", "text": "Treat retrieval-augmented generation as an active-learning loop where the retriever queries a human annotator for the single document that would most reduce the language model's predictive uncertainty."},
+  {"id": "i08", "text": "Detect reward-hacking in RLHF by monitoring the self-diversity collapse of policy samples using distributional quantile statistics over the reward model's outputs."},
+  {"id": "i09", "text": "Fine-tune a large language model with low-rank adapters to follow instructions."},
+  {"id": "i10", "text": "Model the full return distribution in reinforcement learning with quantile regression instead of expected value."},
+  {"id": "i11", "text": "Use prediction-powered inference to build valid confidence intervals for the win-rate of one language model over another when most pairwise judgments come from an unreliable LLM judge rather than humans."},
+  {"id": "i12", "text": "Combine conformal risk control with constitutional AI so that an assistant provably abstains from responses whose principle-violation score exceeds a user-chosen tolerance."}
+]

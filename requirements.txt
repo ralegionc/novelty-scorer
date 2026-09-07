@@ -1,0 +1,23 @@
+# ---- Core (always required) ----
+numpy>=1.23
+scipy>=1.9
+scikit-learn>=1.1
+requests>=2.28
+
+# ---- Optional: real SPECTER embeddings for research-idea novelty ----
+# Needed only for the high-quality embedding backend (backend="specter").
+# The pipeline runs without these using backend="tfidf" (offline, no downloads).
+sentence-transformers>=2.2 ; extra == "specter"
+torch>=1.13 ; extra == "specter"
+
+# ---- Optional: better keyphrase extraction for axis 2 ----
+# Falls back to a scikit-learn n-gram extractor if not installed.
+yake>=0.4.8 ; extra == "concepts"
+
+# ---- Optional: density clustering for axis 3 ----
+# Falls back to k-means (scikit-learn) if not installed.
+hdbscan>=0.8.33 ; extra == "cluster"
+
+# ---- Optional: inter-rater reliability for validation ----
+# A pure-python ordinal alpha is implemented as a fallback if absent.
+krippendorff>=0.6.0 ; extra == "validation"

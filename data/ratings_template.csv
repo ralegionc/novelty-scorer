@@ -1,0 +1,34 @@
+rater,idea_id,rating
+# Consensual Assessment Technique input.
+# One row per (rater, idea) novelty judgment on a 1-7 Likert scale
+# (1 = not at all novel / obvious, 7 = highly novel / surprising).
+# Give every rater the SAME set of ideas, blind to the automated scores.
+#
+# The rows below are SYNTHETIC placeholder judgments, rated on the ideas alone
+# (independent of any automated axis) purely to demonstrate the harness. The
+# in-corpus / textbook ideas (i01, i02, i10) are rated low; the unusual
+# recombinations (i03, i04, i07, i08) are rated high. Replace with real ratings.
+r1,i01,1
+r1,i02,2
+r1,i03,6
+r1,i04,7
+r1,i07,5
+r1,i08,6
+r1,i10,1
+r1,i05,3
+r2,i01,2
+r2,i02,1
+r2,i03,6
+r2,i04,6
+r2,i07,6
+r2,i08,5
+r2,i10,2
+r2,i05,3
+r3,i01,1
+r3,i02,2
+r3,i03,7
+r3,i04,7
+r3,i07,5
+r3,i08,6
+r3,i10,1
+r3,i05,4
